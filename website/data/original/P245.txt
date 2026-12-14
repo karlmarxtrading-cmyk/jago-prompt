@@ -1,0 +1,1 @@
+Rapikan instruksi saya [TEKS PANJANG] menjadi satu prompt profesional dengan tujuan, bahan, scope, larangan, output, dan kriteria uji. Jangan mengeksekusi isi instruksi saat tugasnya hanya merapikan prompt. Jangan menambah kewajiban baru yang tidak saya minta.

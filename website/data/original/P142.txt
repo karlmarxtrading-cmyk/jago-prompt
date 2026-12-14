@@ -1,0 +1,1 @@
+Buat rubrik penilaian jawaban esai untuk [SOAL] dengan poin metode, proses, hasil, dan komunikasi. Berikan contoh jawaban benar alternatif dan kesalahan parsial yang mendapat skor. Jangan menghukum metode sah hanya karena berbeda dari kunci.

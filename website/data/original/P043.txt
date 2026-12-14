@@ -1,0 +1,1 @@
+Uji halaman [HTML/URL] pada lebar 320, 360, 390, 768, dan 1280 piksel. Cari elemen yang keluar layar, tabel yang menyiksa, tombol terpotong, teks terlalu kecil, dan kontras buruk. Ambil screenshot tiap lebar, perbaiki hanya CSS/markup yang menyebabkan masalah, lalu ulangi pemeriksaan.

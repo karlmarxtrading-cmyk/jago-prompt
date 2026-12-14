@@ -1,0 +1,1 @@
+Saya sudah menyukai desain [HALAMAN/APLIKASI]. PERINTAH INI BUKAN REDESIGN. Pertahankan layout, warna, identitas visual, navigasi, interaksi, dan fitur yang ada. Ubah hanya [DAFTAR ELEMEN]. Lampirkan diff dan screenshot untuk memastikan perubahan di luar daftar tidak terjadi.

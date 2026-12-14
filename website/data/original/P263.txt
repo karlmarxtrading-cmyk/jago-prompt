@@ -1,0 +1,1 @@
+Proyek [NAMA] sudah beberapa kali revisi. Baca semua laporan dan pilih akar masalah yang berulang. Buat satu daftar masalah yang masih nyata beserta tes reproduksi dan perubahan paling kecil untuk menyelesaikannya. Jangan mulai ulang arsitektur tanpa bukti kebutuhan.

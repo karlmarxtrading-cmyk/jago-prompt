@@ -1,0 +1,1 @@
+Buat checklist defensif untuk aplikasi [STACK] mencakup autentikasi, authorization, CSRF, validasi input, session, header, secret, logging, backup, dan dependency. Sertakan cara verifikasi aman dengan lingkungan staging yang diizinkan dan prioritas perbaikan.

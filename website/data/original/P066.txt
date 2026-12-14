@@ -1,0 +1,1 @@
+Untuk website [FILE], tambahkan tema terang dan gelap dengan kontras teks yang baik. Jika desain sudah ada, pertahankan gaya aslinya. Uji pemilihan tema, refresh halaman, preferensi sistem, dan tombol aksesibilitas tanpa mengubah isi data pengguna.

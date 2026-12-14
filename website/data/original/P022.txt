@@ -1,0 +1,1 @@
+Baca brainstorming.md yang saya lampirkan secara utuh. Buat PRD.md yang mencakup tujuan, aktor, ruang lingkup, fitur wajib, alur, konten, desain, aksesibilitas, keamanan, larangan, dan acceptance criteria yang terukur. Semua keputusan saya adalah kanon. Pertanyaan terbuka dipisahkan, bukan diasumsikan.

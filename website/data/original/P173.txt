@@ -1,0 +1,1 @@
+Saya menanyakan [PERTANYAAN] tetapi sumber [DOKUMEN] tidak menjelaskannya dengan cukup. Tulis jawaban yang jujur: apa yang diketahui, bukti yang tersedia, apa yang belum bisa disimpulkan, dan data tambahan yang paling relevan, tanpa menebak.

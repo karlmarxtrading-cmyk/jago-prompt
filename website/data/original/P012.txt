@@ -1,0 +1,1 @@
+Masalah yang saya temui adalah [MASALAH]. Temukan tiga solusi yang dapat dibuat bersama AI: sederhana, menengah, dan lanjutan. Untuk setiap solusi sebutkan target pengguna, hasil nyata, biaya relatif, risiko, serta contoh demo yang dapat memperlihatkan manfaatnya.

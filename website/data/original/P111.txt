@@ -1,0 +1,1 @@
+Untuk aplikasi penulisan [PROYEK], spesifikasikan autosave, indikator status, riwayat revisi, penanganan konflik antar-tab, dan perlindungan saat save gagal. Jika pengguna memilih buang perubahan, minta tindakan eksplisit dan pastikan catatan sebelumnya tidak rusak.

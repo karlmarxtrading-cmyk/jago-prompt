@@ -1,0 +1,1 @@
+Saya memiliki daftar pekerjaan [TASK]. Susun prioritas hari ini berdasarkan tenggat, dampak, ketergantungan, dan waktu yang tersedia. Pisahkan tugas yang membutuhkan persetujuan dari yang bisa saya kerjakan sendiri. Berikan checklist selesai dengan bukti, bukan sekadar status subjektif.

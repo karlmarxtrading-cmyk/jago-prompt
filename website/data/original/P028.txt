@@ -1,0 +1,1 @@
+Tulis bagian PRD “hasil yang wajib diserahkan” untuk proyek [JENIS]. Jelaskan berkas nyata (HTML, ZIP source, MP4, PDF, atau lainnya), nama file, struktur folder, README, manifest SHA-256, bukti QA, dan cara menjalankan. Jangan mengklaim berkas dibuat hanya karena spesifikasinya selesai.

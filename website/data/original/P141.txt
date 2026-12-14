@@ -1,0 +1,1 @@
+Ubah pembuktian [TEOREMA] menjadi urutan klaim kecil. Untuk setiap klaim jelaskan dari mana asalnya, syarat yang dipakai, dan contoh penerapan. Setelah itu sajikan pembuktian formal lengkap agar murid bisa melihat perbedaan intuisi dan bukti.

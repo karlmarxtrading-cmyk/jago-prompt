@@ -1,0 +1,1 @@
+Baca PRD [FILE]. Susun 50 kasus uji yang benar-benar relevan, meliputi fungsi, validasi, HP/desktop, aksesibilitas, keamanan, performa, kesalahan, dan regresi. Setiap baris memuat ID, langkah, hasil harapan, bukti yang dibutuhkan, dan status awal NOT TESTED.

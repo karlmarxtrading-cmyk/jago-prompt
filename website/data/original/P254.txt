@@ -1,0 +1,1 @@
+Periksa jawaban AI [RESPONS] dan beri label pada setiap kalimat: rencana, asumsi, tindakan dilaporkan, atau hasil yang diverifikasi. Buat balasan yang meminta bukti minimum untuk klaim terpenting tanpa menuduh hal yang belum terbukti.

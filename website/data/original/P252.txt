@@ -1,0 +1,1 @@
+Susun prompt untuk [PROYEK] dalam urutan: hasil minimum yang harus bekerja, uji kegagalan, kualitas visual, performa, aksesibilitas, dan bukti rilis. Jangan menghapus fitur wajib untuk mengejar skor estetika atau performa.

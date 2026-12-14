@@ -1,0 +1,1 @@
+Saya guru [MAPEL] dan siswa saya kesulitan [MASALAH]. Usulkan aplikasi pendidikan yang mengatasi kesulitan itu. Bedakan fitur yang benar-benar membantu belajar dari fitur hiasan. Sertakan satu alur siswa, satu alur guru, dan tes untuk memastikan pembahasan tidak menyesatkan.

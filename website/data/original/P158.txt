@@ -1,0 +1,1 @@
+Untuk aplikasi pendidikan [APLIKASI], buat threat model sederhana: aset penting, siapa yang mengakses, jalur data, ancaman realistis, dampak, dan mitigasi. Utamakan privasi data siswa dan kontrol akses. Jelaskan menggunakan contoh mudah.

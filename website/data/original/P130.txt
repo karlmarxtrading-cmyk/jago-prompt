@@ -1,0 +1,1 @@
+Deployment [VERSI] menyebabkan [GEJALA]. Buat langkah rollback aman berdasarkan riwayat deploy/commit yang benar-benar ada. Periksa dampak pada database, aset, dan cache. Jangan melakukan rollback membabi buta jika migrasi data tidak kompatibel.

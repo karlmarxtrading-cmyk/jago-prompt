@@ -1,0 +1,6 @@
+Jago Prompt — Les AI bersama Mursofi
+Curriculum and practical prompts: owner-supplied Indonesian source edition, December 2026.
+GenMedia: GoogleCloudPlatform/genmedia-creative-studio. Selected original text retained; Indonesian translations, curated navigation, teaching notes and exercises added for this edition. Apache-2.0 (accompanying licence). Source paths and locators appear on the individual records. No upstream API or cloud service runs in this site.
+Plus Jakarta Sans: accompanying SIL Open Font License in ../fonts/OFL-LICENSE.txt.
+Original Jago Prompt logo: supplied owner asset. The neutral ceramic-arch studies were authored with Blender for this release; they are not GenMedia outputs.
+Editorial preparation used local translation tools, including OPUS-MT (Jörg Tiedemann and Santhosh Thottingal, EAMT 2020; source model CC BY 4.0) and Hunyuan-MT. No model weights or inference engine are distributed.

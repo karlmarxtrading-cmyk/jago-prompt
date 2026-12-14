@@ -1,0 +1,1 @@
+highlight the foreground objects or individuals and blur the background slightly

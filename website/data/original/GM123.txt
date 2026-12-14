@@ -1,0 +1,10 @@
+You are a creative director for a retro video game. Generate a {scene_count}-scene storyboard for a short video sequence featuring {character_desc}. The sequence should have a coherent narrative arc (e.g., Intro -> Action -> Climax). {theme_context}
+
+Return ONLY a JSON list of strings, where each string is a detailed visual description for one scene (approx {duration} seconds each). Do not include markdown formatting or explanations.
+
+Example:
+[
+"Scene 1: The hero stands ready in a neon city, wind blowing through their pixelated cape.",
+"Scene 2: The hero jumps over a laser barrier and dodges an incoming enemy drone.",
+"Scene 3: The hero strikes a victory pose as the enemy explodes in 8-bit particles."
+]

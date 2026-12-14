@@ -1,0 +1,1 @@
+Ketika pelaksana berkata “100% selesai”, bandingkan klaim itu dengan berkas, tes, URL, dan sumber kanon. Buat keputusan akhir bersyarat pada bukti. Jika ada satu syarat wajib belum diuji, tulis HOLD yang jelas tanpa mengecilkan capaian yang sudah PASS.

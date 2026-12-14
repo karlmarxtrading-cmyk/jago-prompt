@@ -1,0 +1,1 @@
+Tulis update kerja kepada tim tentang [PROYEK]: apa yang selesai, bukti, apa yang sedang ditangani, hambatan nyata, dan keputusan yang dibutuhkan. Gunakan nada tenang dan profesional. Jangan menyatakan tugas selesai jika masih dalam QA atau deployment.

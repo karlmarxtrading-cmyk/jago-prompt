@@ -1,0 +1,1 @@
+Bandingkan [SUMBER.md] dengan [HASIL.html] secara sistematis: judul, paragraf, daftar, tabel, kode, rumus, soal, jawaban, tautan, dan urutan. Buat daftar selisih konten teridentifikasi. Perbaiki masalah keterbacaan HTML tanpa mengurangi satu pun materi kanon.

@@ -1,0 +1,1 @@
+Baca ZIP pengarahan [NAMA.zip], seluruh lampiran, dan PRD kanon. Jalankan tugas secara bertahap pada lingkungan yang diizinkan, pertahankan fitur yang lulus, uji di browser dan kode, lalu serahkan HASIL.zip beserta log, screenshot, manifest, dan daftar PASS/FAIL/BLOCKED/NOT TESTED. Jangan mengaku sukses tanpa file nyata.

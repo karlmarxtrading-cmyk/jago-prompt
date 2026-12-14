@@ -1,0 +1,1 @@
+Susun validator untuk bank soal [JSON/CSV] yang memeriksa ID unik, opsi lengkap, indeks kunci valid, pembahasan tersedia, Unicode, rumus, topik, serta duplikasi hampir sama. Laporkan jumlah total, jumlah lolos, gagal, dan sampel verifikasi manusia.

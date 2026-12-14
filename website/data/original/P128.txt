@@ -1,0 +1,1 @@
+Saya ingin mengembangkan fitur [FITUR] tanpa menyentuh main sebelum tes lulus. Rancang workflow branch, commit kecil, pull request, audit diff, uji otomatis, preview staging, dan merge hanya setelah syarat yang saya tetapkan terpenuhi.

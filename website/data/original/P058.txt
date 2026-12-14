@@ -1,0 +1,1 @@
+Website [DAFTAR_REFERENSI] hanya sebagai benchmark visual dan sumber screenshot, bukan target perubahan. Kerjakan hanya [WEBSITE_TARGET]. Dilarang mendorong commit, mengubah data, atau mengedit UI aplikasi referensi. Laporkan bila ada kebutuhan yang mengharuskan melampaui batas ini.

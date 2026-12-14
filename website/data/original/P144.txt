@@ -1,0 +1,1 @@
+Untuk contoh JavaScript/Python matematika [TUGAS], tampilkan kode minimal yang bisa dijalankan, penjelasan setiap baris, dan tiga tes input termasuk batas. Bedakan hasil program dengan pembuktian matematis; jika kode hanya simulasi, beri label itu.

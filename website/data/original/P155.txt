@@ -1,0 +1,1 @@
+Saya hanya ingin menguji sistem yang saya miliki atau telah mendapat izin tertulis. Bantu buat dokumen scope untuk audit keamanan [ASET]: pemilik, target, periode, metode yang diizinkan, batas data, kontak insiden, dan kegiatan yang dilarang. Jangan menyarankan serangan pada target di luar scope.

@@ -1,0 +1,1 @@
+Buat panduan onboarding Les AI untuk murid baru berdasarkan aturan [ATURAN KELAS]. Jelaskan perangkat minimum, akses ChatGPT yang tersedia, cara mengirim hasil tugas, privasi data, dan cara meminta bantuan. Jangan mengharuskan langganan yang belum disepakati.

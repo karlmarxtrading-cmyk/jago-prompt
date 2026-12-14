@@ -1,0 +1,1 @@
+Tulis deskripsi fitur keamanan [PRODUK] dengan bahasa marketing yang dapat diverifikasi, seperti pembatasan hak akses dan pengujian backup. Jangan mengklaim “100% aman”, “anti-hack total”, atau memiliki sertifikasi yang belum ada buktinya.

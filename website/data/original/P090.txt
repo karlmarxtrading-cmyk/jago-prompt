@@ -1,0 +1,1 @@
+Audit aturan “Owner terakhir tidak boleh terhapus atau diturunkan” pada [APLIKASI]. Uji satu Owner, dua Owner, downgrade, suspend, hard-delete, serta request bersamaan. Perhatikan proteksi pada service/backend, bukan hanya tombol yang disembunyikan.

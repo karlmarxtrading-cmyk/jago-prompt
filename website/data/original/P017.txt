@@ -1,0 +1,1 @@
+Untuk ide [IDE], buat daftar asumsi paling berisiko: siapa yang butuh, tugas apa yang diselesaikan, apakah datanya ada, dan apakah bisa dijalankan dengan biaya wajar. Usulkan eksperimen murah untuk tiap asumsi tanpa membangun produk penuh dulu.

@@ -1,0 +1,1 @@
+Rancang lab keamanan web yang berjalan di localhost dan sengaja memakai data palsu untuk melatih deteksi kesalahan login, input validation, dan pengaturan izin. Siswa harus belajar mengenali serta memperbaiki bug, bukan menyerang sistem publik.

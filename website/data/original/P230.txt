@@ -1,0 +1,1 @@
+Dari angka [BIAYA/PENDAPATAN], buat budget dasar dan dua skenario asumsi. Pisahkan biaya tetap, variabel, dan sekali bayar. Tunjukkan rumus, sensitivitas, dan informasi yang masih belum diketahui; jangan mengarang pemasukan masa depan.

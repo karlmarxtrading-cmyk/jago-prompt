@@ -1,0 +1,1 @@
+Buat spesifikasi panel Owner dan Admin pada Laravel [SAAS] dengan navigasi ringkas, antrean order, pencarian, filter, aksi approve/deny, dan manajemen pengguna. Ikuti gaya Filament jika sesuai stack saat ini; jangan mengganti framework hanya demi nama alat. Uji peran dan larangan akses.

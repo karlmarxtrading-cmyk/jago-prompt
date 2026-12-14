@@ -1,0 +1,1 @@
+Audit workbook [FILE.xlsx] untuk formula error, referensi salah, circular reference, angka hard-coded, format tanggal, dan konsistensi total. Tunjukkan koordinat sel, hasil yang diharapkan, serta contoh uji silang. Jangan mengubah data input asli tanpa izin.

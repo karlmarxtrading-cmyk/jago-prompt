@@ -1,0 +1,1 @@
+Untuk tugas prediksi [TUGAS], buat baseline sederhana yang mudah dijelaskan, seperti rata-rata, aturan, regresi, atau pohon keputusan. Nilai pada data uji terpisah sebelum mengusulkan model lebih kompleks. Jelaskan apakah peningkatannya cukup berarti untuk membayar biaya tambahan.

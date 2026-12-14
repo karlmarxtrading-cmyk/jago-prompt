@@ -1,0 +1,1 @@
+Audit HASIL.zip berdasarkan PRD.md, bukan berdasarkan laporan pelaksana. Ekstrak seluruh file, inspeksi kode, jalankan tes yang tersedia, dan buat matriks requirement-ID, file, langkah uji, hasil, bukti, status PASS/FAIL/BLOCKED/NOT TESTED. Tulis keputusan GO atau HOLD hanya dari bukti.

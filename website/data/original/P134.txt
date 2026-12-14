@@ -1,0 +1,1 @@
+Mulailah dari daftar file dan checkpoint di [LOKASI]. Verifikasi keberadaan, checksum, tanggal, serta tes yang sudah lulus. Pertahankan perubahan valid, pulihkan hanya bagian yang belum selesai, lalu berikan ZIP hasil terbaru dan ringkasan hasil yang tidak dapat dipulihkan.

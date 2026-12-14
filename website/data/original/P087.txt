@@ -1,0 +1,1 @@
+Pada panel Admin [SAAS], buat tindakan “Setujui” yang berlaku sekali per order sah, aman dari klik ganda dan persetujuan dua staf bersamaan. Perbarui entitlement Premium, tanggal akhir, dan audit log dalam transaksi yang konsisten. Tampilkan hasil langsung di halaman tanpa memerlukan reload manual.

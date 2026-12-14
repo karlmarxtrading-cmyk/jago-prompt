@@ -1,0 +1,1 @@
+Jika tugas [TUGAS] terhalang akses akun, deployment, data, atau perangkat, tulis BLOCKED beserta prasyarat spesifik. Selesaikan seluruh bagian lain yang bisa dikerjakan dan berikan file hasil parsialnya. Jangan mengganti status menjadi PASS dan jangan meminta saya mengulang informasi yang sudah tersedia.

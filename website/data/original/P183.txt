@@ -1,0 +1,1 @@
+Baca daftar pertanyaan dan keluhan [DATA]. Buat FAQ dikelompokkan berdasarkan topik, dengan jawaban satu paragraf, instruksi praktis, dan eskalasi jika masalah belum selesai. Jangan membuat janji layanan, batas waktu, atau fitur yang belum dipastikan.

@@ -1,0 +1,1 @@
+Rancang alur aplikasi [PAPERFORMA] mulai dari tempel teks AI, pilih HTML/PDF, pratinjau, ekspor, dan buka ulang. Untuk tiap langkah jelaskan apa yang terjadi, tampilkan progress/error, dan hindari pilihan teknis yang tidak dibutuhkan pengguna.

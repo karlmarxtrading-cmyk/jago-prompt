@@ -1,0 +1,1 @@
+Saya mempunyai website [TARGET]. Pilih urutan 10 screenshot yang benar-benar menampilkan fungsi dari login sampai hasil akhir. Jelaskan adegan, layar, anotasi yang boleh ditambah, dan informasi sensitif yang harus ditutup. Jangan membuat screenshot palsu sebagai bukti fungsi.

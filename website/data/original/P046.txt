@@ -1,0 +1,1 @@
+Periksa [HALAMAN] untuk urutan heading, label input, teks alternatif gambar, fokus keyboard, ukuran sentuh, kontras, dan pembaca layar pada area tabel/kartu. Catat setiap kegagalan beserta elemen tepatnya dan contoh perubahan yang tidak mengacak desain.

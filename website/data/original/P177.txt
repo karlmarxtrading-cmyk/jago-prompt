@@ -1,0 +1,1 @@
+Bandingkan [SOURCE.md] dan [REVISI.md] per heading, paragraf, rumus, kode, contoh, dan latihan. Daftarkan yang dihapus, dipindah, ditambah, atau diubah makna. Jika sebuah perubahan tidak diminta, sarankan mengembalikannya dan jelaskan alasannya.

@@ -1,0 +1,1 @@
+Saya sudah menyukai UI/UX pada source [ZIP/REPO]. Tugas hanya menambah [FITUR] dan memperbaiki [MASALAH]. Wajib pertahankan identitas, struktur navigasi, desain kartu, warna, dan fitur lain. Sertakan screenshot before/after dan laporan diff untuk menunjukkan perubahan terbatas.

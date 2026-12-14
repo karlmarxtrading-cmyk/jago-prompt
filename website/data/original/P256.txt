@@ -1,0 +1,1 @@
+Saya ingin mengubah [KOMPONEN] pada sistem yang sudah bekerja. Daftarkan file yang mungkin terdampak, data yang harus dilindungi, kemungkinan regresi, pengujian yang wajib diulang, dan cara memulihkan versi sebelumnya. Jangan menambah perubahan lain.

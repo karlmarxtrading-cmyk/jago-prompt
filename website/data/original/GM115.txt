@@ -1,0 +1,1 @@
+make sure that the subjects move the body in the video to avoid a static video, add slow motion to the video.

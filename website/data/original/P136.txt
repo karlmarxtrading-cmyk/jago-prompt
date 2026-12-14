@@ -1,0 +1,1 @@
+Selesaikan soal [SOAL] dengan dua metode yang sah. Bandingkan jumlah langkah, asumsi, dan kemungkinan salah. Verifikasi jawaban dengan substitusi atau cara lain, lalu jelaskan kapan masing-masing metode lebih cocok untuk ujian.

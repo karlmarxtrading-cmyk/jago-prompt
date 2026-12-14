@@ -1,0 +1,1 @@
+Saya melampirkan [BUKU.md]. Sederhanakan untuk murid pemula: tiap konsep diawali contoh, istilah penting dijelaskan langsung, kode diberi cara menjalankan, soal diberi jawaban tepat setelahnya, dan istilah pedagogi yang tidak relevan dihapus. Jangan kehilangan isi bab atau mengubah rumus.

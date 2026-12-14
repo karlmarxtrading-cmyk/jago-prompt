@@ -1,0 +1,1 @@
+Saya memiliki bank soal [FILE]. Jangan memparafrasekan pertanyaan final, pilihan jawaban, nilai, atau ID. Perbaiki hanya pembahasan atau metadata yang jelas saya izinkan. Buat laporan perbandingan byte/hash atau diff pada bagian yang terkunci.

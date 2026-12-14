@@ -1,0 +1,1 @@
+Dari TP=[A], FP=[B], FN=[C], TN=[D], hitung accuracy, precision, recall, dan F1 dengan langkah jelas. Jelaskan secara kontekstual kesalahan mana yang paling mahal. Bila penyebut nol, jelaskan konvensi yang dipilih, bukan membagi nol.

@@ -1,0 +1,1 @@
+Ambil proses kerja [PROSES] dan ubah menjadi SOP satu halaman: pemicu, masukan, langkah, pemeriksaan mutu, penanggung jawab, dan tindakan jika gagal. Buat versi pemula yang tidak memerlukan pengetahuan teknis implisit.

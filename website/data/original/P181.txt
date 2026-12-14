@@ -1,0 +1,1 @@
+Konversikan materi [FILE.md] menjadi satu HTML mandiri yang setia 100% pada isi sumber secara semantik. Prioritaskan keterbacaan murid, tabel mobile berbentuk kartu, kode yang dapat digulir secara lokal, rumus yang benar, daftar isi, dan print CSS. Uji pemakaian offline.

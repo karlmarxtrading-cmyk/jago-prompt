@@ -1,0 +1,1 @@
+Untuk aksi persetujuan [ORDER], buat tes yang menjalankan dua atau lebih staf secara bersamaan. Pastikan transaksi idempotent, satu grant Premium, audit log jelas, dan hasil UI konsisten. Jangan gunakan pelanggan atau pembayaran nyata saat QA.

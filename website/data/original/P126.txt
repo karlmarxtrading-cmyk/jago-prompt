@@ -1,0 +1,1 @@
+Untuk repo [REPO], tentukan Framework preset, build command, output directory, root directory, dan environment variables setelah membaca file yang ada. Jika output sudah siap di dist, jangan membuat build baru tanpa perlu. Beri langkah isi dashboard dan tes URL sesudah publish.

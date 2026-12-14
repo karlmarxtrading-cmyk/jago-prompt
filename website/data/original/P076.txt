@@ -1,0 +1,1 @@
+Buat simulasi suhu dan kecepatan kipas dengan dua atau tiga fungsi keanggotaan yang terlihat di grafik. Jelaskan fuzzy sebagai derajat kecocokan, bukan probabilitas. Murid dapat mengubah suhu dan melihat perhitungan langkah demi langkah serta hasil defuzzifikasi.

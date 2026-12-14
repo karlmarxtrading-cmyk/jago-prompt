@@ -1,0 +1,1 @@
+Ubah data soal [CSV] menjadi JSON dengan schema yang saya tetapkan. Jangan mengganti teks soal, opsi, jawaban, atau ID. Validasi setiap baris, tandai data tak lengkap, dan sertakan ringkasan jumlah yang sukses maupun gagal.

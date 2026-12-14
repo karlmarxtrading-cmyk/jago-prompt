@@ -1,0 +1,1 @@
+Rancang demo Les AI selama satu pertemuan: murid mengusulkan ide, ChatGPT membantu brainstorming, murid menyimpan brainstorming.md, membuat PRD.md, mengarahkan Work bila tersedia, dan memeriksa file hasil. Siapkan hasil cadangan yang nyata untuk ditunjukkan jika fitur akun tidak tersedia.

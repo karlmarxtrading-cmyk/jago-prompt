@@ -1,0 +1,1 @@
+Gunakan [DOKUMEN.md] sebagai kanon. Bandingkan semua heading, tabel, teks, blok kode, rumus, Unicode, tautan, dan paragraf terhadap [HASIL.html] serta [HASIL.pdf]. Buat audit terperinci per bagian. Jangan menyatakan 100% cocok hanya karena jumlah heading sama.

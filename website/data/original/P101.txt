@@ -1,0 +1,1 @@
+Spesifikasikan keluaran HTML satu file yang memuat font/CSS/aset lokal seperlunya sehingga buku bisa dibuka tanpa internet. Jangan menanam API key atau script eksternal yang tidak perlu. Ukur ukuran file dan uji browser pada kondisi offline.

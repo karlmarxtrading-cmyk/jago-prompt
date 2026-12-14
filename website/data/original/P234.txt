@@ -1,0 +1,1 @@
+Untuk hasil [JENIS FILE], susun checklist nama, format, isi, lisensi, keamanan, versi, cara buka, QA, dan checksum bila relevan. Bedakan pemeriksaan yang dapat dilakukan otomatis dan yang perlu tinjauan manusia.

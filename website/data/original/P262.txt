@@ -1,0 +1,1 @@
+Audit editor [FITUR] untuk autosave, restore, dua tab, kegagalan pembacaan disk, impor file senama, dan pilihan buang perubahan. Rancang tes yang membuktikan data lama tidak tertimpa diam-diam. Jangan menghapus catatan sampai tindakan pengguna benar-benar eksplisit.

@@ -1,0 +1,1 @@
+Ajarkan konsep [KONSEP] melalui dua jawaban siswa: satu benar dan satu salah yang masuk akal. Tunjukkan persis di langkah mana kesalahan terjadi, mengapa menggoda untuk dilakukan, dan bagaimana memperbaikinya. Tutup dengan satu soal baru beserta jawaban langsung.

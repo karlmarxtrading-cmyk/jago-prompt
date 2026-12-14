@@ -1,0 +1,1 @@
+Kode [FITUR] lulus tes lokal tetapi belum diuji di staging. Tulis laporan dua kolom: bukti lokal yang benar-benar PASS dan tes cloud yang masih BLOCKED/NOT TESTED. Buat rencana deployment aman tanpa menyebut produk sudah live.

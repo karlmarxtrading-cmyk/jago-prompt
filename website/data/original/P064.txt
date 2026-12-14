@@ -1,0 +1,1 @@
+Bandingkan revisi [VERSI_BARU] dengan baseline [VERSI_ASLI]. Temukan setiap perubahan di luar mandat [SCOPE]. Buat patch yang membatalkan perubahan tak terotorisasi namun mempertahankan perbaikan yang benar. Jangan menimpa pekerjaan pengguna yang muncul setelah baseline tanpa membandingkan riwayat.

@@ -1,0 +1,3 @@
+Saya mempunyai spesifikasi bank soal matematika [FILE KANON] dan source [SOURCE.zip]. Target saya [JUMLAH] soal, tetapi angka itu WAJIB dibuktikan dari data, bukan sekadar ditulis di landing page.
+Buat blueprint topik, subtopik, level, kompetensi, serta pembahasan yang benar. Saat membuat/menambah soal, gunakan ID unik, opsi yang tidak ambigu, satu kunci benar, penjelasan langkah demi langkah, pemeriksaan matematika independen, dan validator deterministik. Jika soal sumber dinyatakan terkunci, jangan mengubah teks atau jawabannya.
+Bangun latihan yang responsif dan mudah dipakai, bukan katalog acak yang menyiksa murid. Uji jumlah soal, duplikasi, jawaban, layout HP, autosave, dan data yang salah. Serahkan aplikasi nyata, hasil validasi, dan ZIP final dengan manifest.

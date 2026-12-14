@@ -1,0 +1,1 @@
+Rancang template portofolio lulusan Les AI berisi ide, PRD, prompt utama, screenshot hasil, file aplikasi/dokumen, laporan QA, dan satu pelajaran dari kegagalan. Gunakan data murid yang diizinkan dan jangan mempublikasikan nama lengkap tanpa persetujuan.

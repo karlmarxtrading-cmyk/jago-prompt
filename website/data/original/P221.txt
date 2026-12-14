@@ -1,0 +1,1 @@
+Klien meminta tambahan [PERMINTAAN] di luar kontrak [SCOPE]. Susun respons profesional yang menjelaskan dampak biaya/waktu/risiko, usulan change request, dan pilihan mempertahankan rilis semula. Jangan diam-diam mengerjakan tambahan tanpa izin.

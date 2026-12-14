@@ -1,0 +1,1 @@
+Implementasikan alur permintaan Premium melalui transfer manual sesuai config [FILE KANON]. Tampilkan metode, rekening, nominal dan mata uang persis dari config; buat nomor referensi unik; tautkan WhatsApp dengan informasi relevan tanpa mengirim data sensitif berlebihan. Staging tidak boleh melakukan transaksi nyata.

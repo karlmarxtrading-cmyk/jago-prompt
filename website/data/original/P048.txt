@@ -1,0 +1,1 @@
+Identifikasi lima mode gagal paling penting untuk [FITUR]: input salah, jaringan putus, timeout, file rusak, dan izin tidak cukup. Buat kasus uji reproduktif untuk masing-masing, pesan pengguna yang jelas, perlindungan data, dan pemulihan yang aman.

@@ -1,0 +1,1 @@
+Untuk keluaran [HTML/MP4/PDF/ZIP], periksa apakah file nyata ada, ukuran masuk akal, format terbaca, dan dapat dibuka dengan aplikasi yang sesuai. Jangan menyamakan naskah, kode render, atau laporan dengan artefak final. Cantumkan SHA-256 dan hasil pemeriksaan.

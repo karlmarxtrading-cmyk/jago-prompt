@@ -1,0 +1,1 @@
+Rancang spreadsheet pelacakan [PROYEK] dengan kolom task, pemilik, prioritas, status, tenggat, blocker, dan bukti selesai. Tambahkan rumus ringkasan yang transparan dan contoh data sintetis. Jangan menjadikan sel status otomatis PASS hanya karena ada tanggal.

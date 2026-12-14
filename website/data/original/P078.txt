@@ -1,0 +1,1 @@
+Buat robot labirin 3×3 dengan tabel Q yang dapat dilihat, langkah, reward, epsilon, dan tombol latih/uji. Jelaskan bahwa eksplorasi dapat menghasilkan hasil berbeda, dan tampilkan rata-rata dari beberapa episode, bukan satu contoh yang kebetulan berhasil.

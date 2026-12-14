@@ -1,0 +1,1 @@
+Audit file HTML [FILE] yang dihasilkan konverter. Uji paragraf panjang, `pre` kode, persamaan matematika, URL panjang, tabel 6 kolom, dan catatan kaki pada lebar 320–390 px. Terapkan pembungkusan dan overflow hanya pada elemen relevan, bukan seluruh halaman.

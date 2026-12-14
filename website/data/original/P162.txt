@@ -1,0 +1,1 @@
+Tinjau daftar dependensi [PACKAGE FILE] dan advisori keamanan yang dapat diakses. Bedakan kerentanan yang memengaruhi konfigurasi proyek dari yang hanya tercantum di daftar. Usulkan versi perbaikan, dampak kompatibilitas, dan tes regresi.

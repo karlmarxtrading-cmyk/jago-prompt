@@ -1,0 +1,1 @@
+Convert this image into an 8-bit pixel art style character. {theme_prompt} The character should be clear against a simple background.

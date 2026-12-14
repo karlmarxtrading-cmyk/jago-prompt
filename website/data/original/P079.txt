@@ -1,0 +1,1 @@
+Buat simulasi regresi linear dari tiga sampai sepuluh titik contoh. Murid dapat mengubah titik, melihat garis perkiraan, menghitung MSE, lalu membandingkan prediksi dengan data baru. Beri penjelasan bahwa korelasi bukan otomatis sebab-akibat.

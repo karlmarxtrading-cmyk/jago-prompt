@@ -1,0 +1,1 @@
+Pada aplikasi [NAMA] ada bug [GEJALA] di [LOKASI]. Gunakan source terakhir sebagai dasar. Temukan akar masalah, tulis tes yang gagal dulu bila bisa, perbaiki seminimal mungkin, lalu jalankan tes lama untuk memastikan fitur yang tidak terkait tidak berubah.

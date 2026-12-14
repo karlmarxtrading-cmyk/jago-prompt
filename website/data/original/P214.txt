@@ -1,0 +1,1 @@
+Buat deskripsi promosi [SAAS] untuk pengguna awam, menjelaskan masalah yang diselesaikan, alur tiga langkah, fitur nyata, batasan Free/Premium yang sudah diputuskan, dan dukungan. Hindari jargon backend di halaman pelanggan serta janji fitur yang belum lulus QA.

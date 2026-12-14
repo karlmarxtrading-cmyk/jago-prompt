@@ -1,0 +1,1 @@
+Write a short, exciting scene direction for a {duration}-second retro video game clip featuring this character. {theme_context} Describe the action, the environment, and the retro game 'feel'. Mention that the game's logo should be visible in the environment (e.g., on a wall, a flag, or as a UI element). Keep it under 150 words.

@@ -1,0 +1,1 @@
+Audit MP4 [FILE] untuk resolusi, rasio 9:16, codec, durasi, audio, subtitle, frame hitam, freeze, sinkron CTA, dan informasi sensitif. Putar penuh serta inspeksi beberapa frame kunci. Jangan menyebut selesai jika render gagal atau MP4 belum ada.

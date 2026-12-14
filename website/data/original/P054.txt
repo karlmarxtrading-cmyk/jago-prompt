@@ -1,0 +1,1 @@
+Buat keputusan GO atau HOLD untuk [VERSI] berdasarkan matriks QA, bukan jumlah PASS saja. Bedakan blocker bisnis, risiko keamanan, kegagalan produk, dan hal yang belum diuji. Jika HOLD, tulis perubahan minimum yang diperlukan dan bukti untuk menghapus setiap blocker.

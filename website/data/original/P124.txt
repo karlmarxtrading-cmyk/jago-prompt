@@ -1,0 +1,1 @@
+Dari hasil latihan sintetis [DATA], kelompokkan kesalahan per konsep, lalu buat kartu remedial: “kamu salah di langkah ini”, contoh benar, satu soal latihan, dan jawaban tepat setelah soal. Jangan memberi label permanen pada kemampuan siswa.

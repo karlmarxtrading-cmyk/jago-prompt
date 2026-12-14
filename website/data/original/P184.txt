@@ -1,0 +1,1 @@
+Periksa tabel pada [FILE.md] yang memiliki tanda pipa, baris salah jumlah kolom, formula probabilitas, dan sel panjang. Perbaiki sintaks Markdown agar setiap baris memiliki kolom yang benar tanpa menghilangkan nilai. Sertakan contoh sebelum/sesudah satu tabel dan laporan jumlah sel.

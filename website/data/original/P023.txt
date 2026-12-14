@@ -1,0 +1,1 @@
+Ubah setiap kebutuhan di [DAFTAR KEBUTUHAN] menjadi kriteria yang dapat diuji dengan format: pengguna melakukan X, sistem menampilkan Y, kasus salah Z, serta bukti yang harus disimpan. Pertahankan makna awal dan tandai kebutuhan yang memerlukan keputusan saya.

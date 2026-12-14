@@ -1,0 +1,1 @@
+Buat pelajaran singkat ketika AI menjawab pertanyaan faktual [PERTANYAAN]. Minta siswa memeriksa dua klaim pada sumber primer, mencatat URL, tanggal, serta kalimat pendukung. Tambahkan satu contoh ketika sumber tidak mendukung jawaban.

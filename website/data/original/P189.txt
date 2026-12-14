@@ -1,0 +1,1 @@
+Buat konsep gambar tentang [AI/ML/LLM] tanpa mengesankan komputer punya kesadaran manusia jika tidak ada dasar. Jelaskan simbol input/data, aturan/model, proses, dan hasil secara konkret. Tambahkan alt-text bagi siswa yang memakai pembaca layar.

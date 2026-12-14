@@ -1,0 +1,1 @@
+Tulis naskah voice-over Bahasa Indonesia untuk [VIDEO] dengan intonasi hangat dan meyakinkan, panjang sesuai [DURASI]. Pecah kalimat agar mudah diucapkan oleh TTS, beri jeda singkat, cara baca istilah Inggris, dan versi teks yang harus cocok dengan subtitle.

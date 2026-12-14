@@ -1,0 +1,1 @@
+Buat demonstrasi algoritma genetika untuk menyusun jadwal sederhana tanpa bentrok. Tampilkan populasi, fitness, seleksi, crossover, mutasi, dan elitism. Bedakan kendala keras dari skor kualitas, sediakan seed untuk reproduksi, dan jelaskan bila solusi terbaik tidak ditemukan.

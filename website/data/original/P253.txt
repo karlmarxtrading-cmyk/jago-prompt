@@ -1,0 +1,1 @@
+Dari audit [LAPORAN HOLD], pilih blocker yang punya bukti jelas, rancang perbaikan akar masalah, matriks tes ulang, dan aturan mempertahankan PASS. Buat prompt siap pelaksana yang berakhir pada file hasil nyata, bukan pengulangan audit saja.

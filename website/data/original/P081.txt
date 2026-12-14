@@ -1,0 +1,1 @@
+Buat demonstrasi pemrosesan kalimat Indonesia yang mendeteksi “belum paham”, “minta soal”, dan “paham tapi masih salah”. Tampilkan normalisasi, token, aturan, hasil, dan keterbatasan negasi. Gunakan kalimat sintetis tanpa percakapan pribadi.

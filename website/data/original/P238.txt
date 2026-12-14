@@ -1,0 +1,1 @@
+Pilih 12 istilah AI yang sering dipakai di kelas, seperti model, training, inference, prompt, dataset, dan evaluation. Jelaskan arti Indonesia, contoh kalimat Inggris pendek, serta satu kesalahan umum. Buat kuis singkat dengan jawaban langsung.

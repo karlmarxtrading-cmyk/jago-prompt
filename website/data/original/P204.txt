@@ -1,0 +1,1 @@
+Rancang video animasi orisinal 2D untuk produk [PRODUK] dengan karakter yang bisa berbicara. Struktur: hook lucu, masalah pengguna, demonstrasi manfaat yang terbukti, punchline, dan CTA sesuai platform. Jangan membuat klaim fungsi di luar spesifikasi resmi.

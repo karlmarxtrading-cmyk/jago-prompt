@@ -1,0 +1,1 @@
+Untuk alur penting [ALUR], matikan JavaScript dan periksa apa yang masih dapat dilakukan. Jika fungsi memang membutuhkan JavaScript, tampilkan pesan fallback yang jelas. Jangan membuat tombol hiasan yang seolah bekerja tetapi tidak memberi hasil.

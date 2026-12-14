@@ -1,0 +1,1 @@
+Kerjakan seluruh pengujian yang dapat diotomasi pada [PROYEK]: unit, integrasi, browser, layout, keyboard, dan data sintetis. Jangan berhenti hanya karena tidak ada siswa atau guru penguji. Namun, jujur tandai aspek penggunaan manusia/perangkat nyata yang belum diuji.

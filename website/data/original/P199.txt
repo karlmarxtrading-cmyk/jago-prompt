@@ -1,0 +1,1 @@
+Dari audio final [AUDIO] dan naskah [NASKAH], buat subtitle SRT Bahasa Indonesia dengan timing yang cocok secara nyata. Jangan menebak waktu hanya dari jumlah huruf. Batasi panjang baris agar terbaca di layar HP dan periksa nomor kontak serta ejaan istilah AI.

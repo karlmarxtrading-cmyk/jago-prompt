@@ -1,0 +1,1 @@
+Saya memberi [FILE_A.md] dan [FILE_B.md] untuk konversi. Bandingkan perubahan isi secara eksplisit. Jangan mencampur paragraf dari kedua versi; jadikan [VERSI_KANON] satu-satunya sumber ekspor dan catat hash sebelum memulai.

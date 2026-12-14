@@ -1,0 +1,1 @@
+Saya ingin alur daftar dan login pada [SAAS] sesederhana benchmark [BENCHMARK] yang saya pilih. Audit jumlah layar, pesan error, pemulihan password, dan langkah verifikasi yang benar-benar diperlukan oleh kontrak proyek. Jangan menambahkan hambatan login atau kebijakan baru tanpa mandat.

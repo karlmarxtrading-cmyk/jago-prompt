@@ -1,0 +1,1 @@
+Anda adalah pelaksana, bukan perancang prompt. Input saya sudah berupa paket pengarahan [ZIP]. Jangan membalas dengan paket pengarahan baru. Hasil akhir yang saya minta adalah satu ZIP aplikasi siap diperiksa berisi source nyata, output build bila perlu, tes, bukti visual, README, dan checksum.

@@ -1,0 +1,1 @@
+Buat laboratorium klasifikasi sintetis yang memperlihatkan TP, FP, FN, dan TN. Murid mengubah angka dan sistem menghitung accuracy, precision, recall, serta F1 termasuk menangani pembagian nol. Jelaskan mengapa akurasi tinggi bisa menipu.

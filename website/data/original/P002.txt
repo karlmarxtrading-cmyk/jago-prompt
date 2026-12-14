@@ -1,0 +1,1 @@
+Saya belum pandai bertanya kepada AI. Pertanyaan saya: [PERTANYAAN]. Jelaskan bagian yang masih kabur, kemudian buat tiga versi prompt: sangat sederhana, rinci, dan versi siap menghasilkan karya. Jangan mengarang tujuan yang belum saya tentukan; tandai pilihan yang perlu saya putuskan.

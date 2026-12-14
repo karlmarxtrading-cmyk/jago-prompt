@@ -1,0 +1,1 @@
+Buat rencana uji model bahasa lokal [NAMA MODEL] untuk Bahasa Indonesia: RAM, respons, ketepatan fakta, kepatuhan format, privasi, dan kecepatan. Jangan mengira file model yang diunduh berarti model dilatih sendiri. Catat perangkat, lisensi, dan hasil yang benar-benar diperoleh.

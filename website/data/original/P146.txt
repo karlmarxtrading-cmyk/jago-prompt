@@ -1,0 +1,1 @@
+Audit dataset [CSV/XLSX] untuk missing values, duplikasi, tipe data, outlier, label salah, dan data pribadi. Buat laporan perubahan yang disarankan serta salinan data bersih; jangan mengganti nilai penting tanpa mencatat alasan dan jumlah baris terdampak.

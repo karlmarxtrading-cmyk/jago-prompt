@@ -1,0 +1,1 @@
+Ambil perintah saya [TEKS] dan pisahkan menjadi prompt brainstorming, prompt PRD, dan prompt eksekusi. Jelaskan apa yang boleh diputuskan di tiap tahap, hasil file yang harus ada, dan kapan perlu persetujuan saya.

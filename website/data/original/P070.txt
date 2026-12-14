@@ -1,0 +1,1 @@
+Ambil tabel [NAMA] yang memiliki banyak kolom. Buat penyajian mobile berupa kartu per baris dengan label setiap sel, sedangkan desktop boleh memakai tabel bila tetap jelas. Pertahankan sel kosong secara bermakna dan pastikan rumus/kode tidak terpotong.

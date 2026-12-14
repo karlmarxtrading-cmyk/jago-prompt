@@ -1,0 +1,1 @@
+Saya pernah mengalami perubahan tak diinginkan [KASUS]. Buat prompt pencegahan yang memisahkan bagian yang boleh diubah, wajib dipertahankan, dan dilarang disentuh. Sertakan perintah audit diff serta penghentian bila perubahan tidak sesuai mandat.

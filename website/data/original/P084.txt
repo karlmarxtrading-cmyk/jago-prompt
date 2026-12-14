@@ -1,0 +1,1 @@
+Buat demonstrasi retrieval kecil dari lima potongan teks ber-ID. Murid mengajukan pertanyaan, mesin menampilkan sumber terpilih dan kalimat yang mendukung, atau “bukti tidak cukup”. Bedakan mesin pencari dokumen dengan LLM yang menyusun kalimat.

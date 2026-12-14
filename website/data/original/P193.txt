@@ -1,0 +1,1 @@
+Untuk landing page [PRODUK], susun galeri foto/screenshot asli dan poster video dengan urutan yang membuktikan fitur paling bernilai. Gunakan lazy loading pada media di bawah layar, alt-text, caption faktual, serta thumbnail yang konsisten. Jangan mengganti aplikasi aslinya.

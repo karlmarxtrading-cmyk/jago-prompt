@@ -1,0 +1,1 @@
+Pilih grafik yang sesuai untuk [DATA]: tren waktu, perbandingan, distribusi, atau korelasi. Sertakan judul, satuan, sumber, dan periode. Jangan memotong sumbu atau memilih warna yang membuat interpretasi menyesatkan tanpa penjelasan.

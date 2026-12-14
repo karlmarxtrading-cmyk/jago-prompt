@@ -1,0 +1,1 @@
+Audit email aplikasi [SAAS] di staging: daftar, reset password, pemberitahuan status, dan antrean mail. Rahasia SMTP hanya di environment variable privat; jangan tulis ke chat, ZIP, atau Git. Uji delivery sesuai lingkungan aman yang ada dan berikan bukti tanpa membocorkan sandi.

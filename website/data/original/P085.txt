@@ -1,0 +1,1 @@
+Untuk SaaS [NAMA] di staging, uji perjalanan pengunjung → daftar → login → dashboard Free → permintaan Premium → status order → persetujuan staf → akses fitur Premium. Gunakan data sintetis dan metode pembayaran simulasi yang diizinkan. Catat setiap langkah, pesan UI, data di DB, dan audit log.

@@ -1,0 +1,1 @@
+Buat simulator neuron dengan dua input, dua bobot, bias, serta pilihan step/ReLU/sigmoid. Tampilkan hitungan z dan aktivasi, lalu contoh gerbang AND serta OR. Bedakan bobot buatan manusia dari proses training.

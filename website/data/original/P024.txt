@@ -1,0 +1,1 @@
+Saya menetapkan [FILE.md] sebagai source of truth proyek [NAMA]. Buat daftar peraturan kanon dan matriks jejak dari pasal/heading ke fitur atau tes. Jika sumber lain berbeda, laporkan konflik beserta lokasinya; jangan memilih keputusan sendiri.

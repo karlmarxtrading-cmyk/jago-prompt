@@ -1,0 +1,1 @@
+Bandingkan [FILE_A.md] dan [FILE_B.md]. Temukan duplikasi, kontradiksi, dan perbedaan makna. Susun usulan dokumen gabungan dengan penanda asal setiap keputusan dan daftar konflik yang belum disetujui. Jangan diam-diam menghapus persyaratan salah satu sumber.

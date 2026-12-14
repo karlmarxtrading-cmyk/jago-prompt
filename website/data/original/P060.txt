@@ -1,0 +1,1 @@
+Tabel pada [FILE.html] terlalu melebar di HP. Pertahankan semua sel, label, rumus, dan urutan informasi dari file.md. Ubah cara penyajian menjadi kartu vertikal atau pola responsif yang mempertahankan hubungan kolom. Uji 320–390 px, keyboard, dan print; jangan menghapus konten.

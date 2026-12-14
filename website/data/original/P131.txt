@@ -1,0 +1,1 @@
+Dari source [REPO/ZIP], buat paket deploy untuk hosting [TARGET] sesuai strukturnya. Hilangkan cache, file rahasia, sampel data pribadi, dan hasil build lama. Sertakan README, SHA-256, daftar berkas, serta tes bahwa file yang dideploy sama dengan yang diuji.

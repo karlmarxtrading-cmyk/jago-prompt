@@ -1,0 +1,1 @@
+Bangun [FITUR] dengan prinsip “lazy interaction/lazy loaded, but full production”: muat mesin berat ketika dibuka, tunda media di luar layar, tetapi semua fungsi tetap selesai dan bekerja saat diminta. Sediakan status memuat, pesan gagal, dan coba lagi. Jangan membuat tombol palsu atau menunda gambar hero yang penting.

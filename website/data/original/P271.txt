@@ -1,0 +1,1 @@
+Pilih 12 prompt dari perpustakaan ini untuk murid baru dan ubah menjadi lembar kerja: judul, kapan dipakai, kolom yang harus diisi, tempat menempel hasil, dan pertanyaan pemeriksaan. Gunakan bahasa santai dan jangan menyertakan terlalu banyak istilah baru.

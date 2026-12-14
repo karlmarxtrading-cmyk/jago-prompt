@@ -1,0 +1,1 @@
+Buat A/B test untuk dua hook iklan [PRODUK]. Pertahankan audiens, durasi, CTA, dan anggaran agar perbandingan adil. Tentukan metrik sejak awal, periode pengukuran, dan kriteria keputusan. Jangan menyimpulkan pemenang sebelum data cukup.

@@ -1,0 +1,1 @@
+Dari konsep visual [KONSEP], buat dua spesifikasi komposisi: vertikal 1080×1920 untuk Reels dan persegi 1080×1080 untuk feed. Perhatikan safe area caption dan tombol platform. Pertahankan identitas warna serta pesan utama.

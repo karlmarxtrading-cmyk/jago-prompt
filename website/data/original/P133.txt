@@ -1,0 +1,1 @@
+Jangan menyebut website selesai hanya karena commit sudah masuk. Verifikasi URL [URL] dan commit terakhir, periksa header respons, file utama, media, tautan, error browser, dan fitur inti. Jika URL tidak bisa diakses dari alat, katakan belum terverifikasi.

@@ -1,0 +1,1 @@
+Buat satu index.html untuk [TUJUAN] memakai HTML, CSS, dan JavaScript seperlunya. Jangan menambahkan backend atau dependensi eksternal kecuali dinyatakan perlu. Pastikan struktur semantik, responsif, navigasi keyboard, validasi input, serta seluruh tombol berfungsi.

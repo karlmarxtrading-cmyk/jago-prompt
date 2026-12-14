@@ -1,0 +1,1 @@
+Saya menyediakan cuplikan log yang telah disamarkan [LOG]. Bantu cari pola anomali, kesalahan konfigurasi, dan sinyal brute-force. Pisahkan indikator dari kepastian insiden; usulkan monitoring, rate limiting, dan langkah respons aman.

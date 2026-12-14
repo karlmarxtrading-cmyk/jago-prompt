@@ -1,0 +1,1 @@
+Kerjakan HANYA perubahan berikut: [DAFTAR PERUBAHAN]. Bagian lain dari [SOURCE UTAMA] adalah baseline beku. Sebelum mengedit, catat hash/daftar file; sesudahnya buat diff dan uji regresi. Jika ada kebutuhan di luar mandat, laporkan sebagai usulan tanpa mengeksekusi.

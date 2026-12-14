@@ -1,0 +1,1 @@
+Saya menemukan dugaan kelemahan pada aset yang diizinkan [DETAIL]. Bantu menulis laporan responsible disclosure berisi dampak, prasyarat, bukti yang telah dianonimkan, rekomendasi perbaikan, dan informasi yang belum pasti. Jangan memuat rahasia atau instruksi penyalahgunaan.

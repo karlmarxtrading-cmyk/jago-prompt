@@ -1,0 +1,1 @@
+Buat laporan RC untuk PaperForma [VERSI]: batas fitur, regression suite, screenshot ID/EN, print CSS, konversi PDF, browser, ukuran paket, dan daftar temuan. Tunjukkan apa yang masih HOLD tanpa mengklaim siap production hanya dari tes otomatis.

@@ -1,0 +1,1 @@
+Rancang blueprint bank soal [MAPEL] untuk [LEVEL] berdasarkan kurikulum yang saya sertakan. Bagi kompetensi, subkompetensi, tingkat kesulitan, tipe penalaran, jumlah soal per kategori, dan bentuk pembahasan. Jangan langsung mengarang ribuan soal sebelum struktur dan cakupan diverifikasi.

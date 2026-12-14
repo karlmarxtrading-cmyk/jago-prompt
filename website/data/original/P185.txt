@@ -1,0 +1,1 @@
+Buat prompt gambar untuk menjelaskan konsep [TOPIK] kepada siswa [USIA]. Tentukan objek utama, hubungan antarbagian, tata letak, palet warna, ruang untuk label, dan gaya visual yang jelas. Hindari teks kecil dan visual yang keliru secara ilmiah. Sertakan checklist kebenaran konsep.

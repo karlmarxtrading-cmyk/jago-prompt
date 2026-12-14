@@ -1,0 +1,1 @@
+Untuk aplikasi [NAMA], buat spesifikasi teks antarmuka ID/EN berdasarkan halaman dan pesan yang sudah diputuskan. Pertahankan istilah bisnis seperti Premium dan referensi pembayaran. Uji bahwa pergantian bahasa tidak mengubah isi formulir atau menghilangkan data pengguna.

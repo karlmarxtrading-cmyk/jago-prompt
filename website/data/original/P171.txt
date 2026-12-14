@@ -1,0 +1,1 @@
+Bandingkan pilihan menjalankan [FITUR AI] memakai kode sendiri, model lokal, dan API berbayar. Periksa harga serta batas layanan terkini bila sumber tersedia. Bedakan biaya setup, komputasi, pemakaian, dan pemeliharaan; jangan membuat angka tarif tanpa sumber.

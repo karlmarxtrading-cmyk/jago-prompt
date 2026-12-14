@@ -1,0 +1,1 @@
+Saya punya prototipe [HTML]. Rancang aktivitas murid sebagai Quality Control: cek 5 fungsi, 3 input salah, layout HP, serta bukti screenshot. Beri lembar penilaian PASS/FAIL/BLOCKED/NOT TESTED dengan contoh jawaban.

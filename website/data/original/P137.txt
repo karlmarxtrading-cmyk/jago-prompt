@@ -1,0 +1,1 @@
+Baca [SOAL OLIMPIADE] dan solusi saya [SOLUSI]. Periksa setiap implikasi, kasus batas, asumsi tersembunyi, dan keunikan jawaban. Jangan menulis “terbukti” jika ada lompatan logika; berikan counterexample bila mungkin.

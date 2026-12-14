@@ -1,0 +1,1 @@
+Untuk arsip [NAMA.zip], hitung daftar berkas, ukuran, CRC, SHA-256, kemungkinan ZIP slip, file duplikat, dan keluaran build yang hilang. Bandingkan terhadap manifest yang disertakan. Jelaskan apakah arsip aman diekstrak dan lengkap untuk tujuan distribusi.

@@ -1,0 +1,1 @@
+Susun rencana uji otorisasi untuk dua akun sintetis di staging [APLIKASI]. Periksa bahwa akun A tidak dapat melihat atau mengubah milik B melalui URL, API, dan formulir. Hindari data nyata dan tulis langkah validasi dengan hasil harapan 403/404 yang sesuai.

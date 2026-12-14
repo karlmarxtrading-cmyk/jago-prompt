@@ -1,0 +1,1 @@
+Buat laboratorium sistem pakar dalam HTML untuk membantu siswa memahami kesalahan pecahan. Input: nilai 0–100 dan jenis kesalahan; output: rekomendasi serta aturan IF–THEN yang aktif. Sediakan contoh input, validasi, dan sedikitnya lima kasus uji termasuk data tidak sah.

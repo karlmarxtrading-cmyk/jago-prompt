@@ -1,0 +1,1 @@
+Jelaskan kepada murid perbedaan mencari sumber dengan RAG, memberi prompt panjang, dan mengubah bobot dengan fine-tuning. Gunakan contoh FAQ sekolah, biaya/kompleksitas relatif, alur data, dan pertanyaan yang tepat untuk memilih pendekatan.

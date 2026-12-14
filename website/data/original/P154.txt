@@ -1,0 +1,1 @@
+Jelaskan tokenisasi, embedding, attention, softmax, decoding, dan keterbatasan LLM memakai analogi sederhana yang tidak menyesatkan. Sertakan simulasi hitung peluang tiga token dan contoh model dapat menjawab salah dengan bahasa sangat meyakinkan.

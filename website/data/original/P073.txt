@@ -1,0 +1,1 @@
+Tambahkan aturan print CSS pada [BUKU.html] agar halaman A4 mudah dibaca, kode tidak terpotong, tabel/kartu utuh, dan link penting memiliki label. Sembunyikan tombol navigasi dari print, tetapi jangan menyembunyikan soal atau pembahasannya.

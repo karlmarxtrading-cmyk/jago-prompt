@@ -1,0 +1,1 @@
+Saya lampirkan PRD.md, HASIL_V1.zip, dan laporan audit. Buat paket pengarahan perbaikan yang hanya menangani FAIL dan BLOCKED. Gunakan source V1, pertahankan semua PASS, minta pelaksana menguji regresi, dan serahkan HASIL_V2.zip serta bukti perbaikan.

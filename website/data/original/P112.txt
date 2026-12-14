@@ -1,0 +1,1 @@
+Uji ekspor novel [DOKUMEN] ke HTML, DOCX/PDF bila fitur tersedia, dengan fokus judul bab, pemisah adegan, italics, paragraf, karakter khusus, dan urutan halaman. Bandingkan isi ekspor dengan sumber tanpa menambah teks.

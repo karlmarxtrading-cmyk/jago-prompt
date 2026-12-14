@@ -1,0 +1,1 @@
+Saya punya tujuan [TUJUAN] dan dataset [DESKRIPSI]. Bantu tetapkan target, fitur yang sah, unit observasi, ukuran performa, baseline, metode pembagian train/validation/test, serta kemungkinan leakage. Jangan mengklaim model sudah terlatih hanya karena desain selesai.

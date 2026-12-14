@@ -1,0 +1,1 @@
+Ukur halaman [URL/HTML] pada jaringan cepat dan jaringan terbatas jika alat tersedia. Catat ukuran transfer, aset terbesar, gambar hero, video autoplay, lazy loading, dan waktu interaksi. Prioritaskan perubahan berpengaruh besar tanpa menghilangkan fungsi yang dijanjikan.

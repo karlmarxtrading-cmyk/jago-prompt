@@ -1,0 +1,1 @@
+Rancang infografik satu halaman tentang [KONSEP AI] dengan urutan input, proses, output, evaluasi, dan satu contoh nyata. Buat isi teks singkat, diagram sederhana, dan deskripsi ilustrasi; bedakan fakta teknis dari metafora.

@@ -1,0 +1,1 @@
+Tulis prompt untuk AI pemeriksa yang tidak boleh mempercayai laporan pelaksana secara otomatis. Auditor harus membaca source dan requirement, menjalankan tes bila tersedia, mencatat bukti, dan menyatakan NOT TESTED atau BLOCKED bila perlu.

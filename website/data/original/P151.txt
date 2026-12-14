@@ -1,0 +1,1 @@
+Saya mengelola log server yang sah. Rancang model deteksi anomali login dari fitur aman seperti frekuensi gagal, perubahan perangkat, dan jam akses. Gunakan data sintetis, jelaskan false positive, privasi, dan pengujian. Tujuannya deteksi dan peringatan, bukan eksploitasi sistem.

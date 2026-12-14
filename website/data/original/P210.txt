@@ -1,0 +1,1 @@
+Dari data [VIEWS, KLIK, CHAT, ORDER, BIAYA], hitung rasio klik, rasio pesan masuk, konversi order, pendapatan kotor, dan keuntungan setelah biaya yang diketahui. Nyatakan penyebut setiap rasio; jika metrik tidak tersedia, kosongkan, jangan memperkirakan tanpa dasar.

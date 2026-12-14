@@ -1,0 +1,1 @@
+Dari PRD [FILE], susun daftar hak dan perjalanan pengguna untuk pengunjung, Free, Premium, Admin, dan Owner bila memang ada. Beri tabel siapa boleh melihat, mengubah, menyetujui, atau menghapus. Jangan membuat peran baru tanpa dasar PRD.

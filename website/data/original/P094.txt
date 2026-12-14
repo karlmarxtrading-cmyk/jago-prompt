@@ -1,0 +1,1 @@
+Selesaikan [SAAS] pada Laravel Cloud staging dengan mutu fitur seperti aplikasi siap bisnis, namun tidak mengaktifkan pembayaran nyata, menghubungi pelanggan sungguhan, atau mempublikasikan production. Verifikasi app ID, env, repo, branch, biaya disetujui, backup, migrasi, dan bukti E2E.

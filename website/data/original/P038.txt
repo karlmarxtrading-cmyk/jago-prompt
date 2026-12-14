@@ -1,0 +1,1 @@
+Pekerjaan AI Agent terhenti. Periksa file, checkpoint, dan bukti yang masih ada terlebih dahulu; jangan menganggap tugas sebelumnya sudah selesai. Pulihkan perubahan yang tervalidasi, lanjutkan dari gerbang yang tersisa, dan jika pemulihan mustahil gunakan source asli serta laporan terakhir untuk merekonstruksi tanpa membuang fitur yang sudah lulus.

@@ -1,0 +1,1 @@
+Rancang dashboard pengguna [SAAS] dengan empat prioritas: status akun, tombol fitur utama, status Premium, dan bantuan. Tunjukkan apa yang tersedia untuk Free, apa yang terkunci, dan langkah permintaan Premium. Jangan memasukkan panel admin ke dashboard pelanggan.

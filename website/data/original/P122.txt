@@ -1,0 +1,1 @@
+Buat spesifikasi tryout PTN [TAHUN] dengan kategori, timer opsional, skor, pembahasan, dan laporan kelemahan. Jika soal adalah prediksi atau latihan buatan, beri label jelas dan jangan menyebutnya bocoran/resmi. Pastikan semua sumber kurikulum yang disebut dapat diperiksa.

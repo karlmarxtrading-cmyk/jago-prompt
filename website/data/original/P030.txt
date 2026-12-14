@@ -1,0 +1,1 @@
+Periksa rancangan PRD.md ini [ISI/FILE] dengan bahasa yang mudah. Tunjukkan apakah tujuan, fitur, data, desain, batas, hasil akhir, dan cara uji sudah ada. Beri contoh perbaikan hanya untuk bagian yang kurang; jangan menulis ulang seluruh konsep siswa.

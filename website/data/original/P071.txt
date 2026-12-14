@@ -1,0 +1,1 @@
+Rancang formulir [KASUS] dengan urutan pertanyaan alami, contoh format masukan, validasi manusiawi, serta pesan kesalahan dekat kolom yang salah. Jelaskan apa yang akan terjadi setelah menekan tombol. Hindari meminta data pribadi yang tidak relevan.

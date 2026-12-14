@@ -1,0 +1,1 @@
+Rancang visual interaktif untuk [FUNGSI], dengan slider parameter, titik penting, domain/range, dan contoh soal. Jelaskan hubungan perubahan parameter dengan perubahan grafik. Uji nilai batas dan pastikan rumus tidak berubah saat slider digeser.

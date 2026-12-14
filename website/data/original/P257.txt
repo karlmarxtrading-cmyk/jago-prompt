@@ -1,0 +1,1 @@
+Tinjau migrasi Laravel [FILE] sebelum dijalankan pada staging. Jelaskan tabel/kolom terdampak, kompatibilitas data lama, nilai default, rollback, serta risiko migrasi destruktif. Jangan menjalankan perubahan database tanpa snapshot dan izin yang sesuai.

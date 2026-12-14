@@ -1,0 +1,1 @@
+Rancang motion graphic untuk konsep [TOPIK], misalnya data → model → prediksi atau prompt → aplikasi → audit. Setiap gerak harus membantu penonton memahami sebab-akibat. Buat urutan frame/adegan, teks layar singkat, dan catatan konsep teknis yang harus akurat.

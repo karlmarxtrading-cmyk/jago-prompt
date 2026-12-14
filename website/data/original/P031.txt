@@ -1,0 +1,1 @@
+Saya lampirkan PRD.md sebagai kanon. Buat dua hasil: satu PAKET_PENGARAHAN.zip berisi sumber, syarat, larangan, matriks tes, dan bukti akhir; satu PROMPT_EKSEKUSI.txt terpisah untuk Work. Bedakan paket arahan dari ZIP aplikasi. Jangan menghapus fitur atau memperluas ruang lingkup.

@@ -1,0 +1,1 @@
+Periksa git diff, file untracked, ukuran media besar, lockfile, secret, dan hasil tes. Buat ringkasan per file: alasan berubah, risiko, dan bukti terkait requirement. Jika ada file di luar scope, tahan push dan minta perbaikan.

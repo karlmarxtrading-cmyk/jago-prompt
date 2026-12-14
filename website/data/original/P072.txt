@@ -1,0 +1,1 @@
+Desain landing page [PRODUK] dengan urutan masalah, manfaat, bukti screenshot nyata, demo, batas kemampuan, FAQ, dan CTA. Gunakan informasi yang saya berikan; jika fitur belum terbukti, jangan menuliskannya sebagai sudah aktif. Jangan mengubah aplikasi produk itu sendiri.

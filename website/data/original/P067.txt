@@ -1,0 +1,1 @@
+Tambahkan Bahasa Indonesia dan Inggris pada [APLIKASI] tanpa memuat ulang data yang sedang diedit. Terjemahkan navigasi, tombol, error, petunjuk, dan label formulir; jangan terjemahkan isi karya pengguna secara otomatis. Uji pergantian bahasa saat editor berisi data.

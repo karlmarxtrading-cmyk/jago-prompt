@@ -1,0 +1,1 @@
+Ubah latihan [FILE] agar setiap soal langsung diikuti jawaban dan penjelasan dengan bahasa siswa pemula. Jangan mengumpulkan kunci di bagian paling bawah. Pertahankan isi, urutan, dan ID soal; yang diubah hanya penyajian.

@@ -1,0 +1,1 @@
+Saya ingin mengurangi bolak-balik yang tidak perlu. Dari tugas [TUGAS], susun prompt yang memberikan seluruh informasi yang sudah diketahui, keputusan yang sudah final, hasil wajib, dan apa yang harus dilakukan jika ada hambatan. Jangan meminta ulang fakta yang telah saya isi.

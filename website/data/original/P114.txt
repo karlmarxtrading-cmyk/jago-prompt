@@ -1,0 +1,1 @@
+Berdasarkan naskah dan sinopsis [FILE], buat pitch satu halaman berisi genre, target pembaca, keunikan cerita, premis, panjang naskah jika datanya tersedia, serta status hak cipta. Jangan mengarang prestasi penjualan atau ulasan.

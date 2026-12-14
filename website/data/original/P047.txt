@@ -1,0 +1,1 @@
+Tinjau proyek [ZIP/REPO] untuk kunci API, password, file .env, data murid nyata, token, serta log sensitif yang tidak boleh terpublikasi. Laporkan lokasi dan langkah mitigasi tanpa menampilkan isi rahasia. Pastikan contoh QA memakai akun/data sintetis dan tidak memicu transaksi nyata.

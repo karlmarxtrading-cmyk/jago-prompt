@@ -1,0 +1,1 @@
+Dokumen belajar dari PaperForma memiliki tabel besar. Perbaiki tampilan tabel menjadi pola responsif atau kartu mobile tanpa kehilangan isi. Pastikan struktur aksesibel, label kolom terlihat, sel kosong dipahami, rumus lengkap, serta cetak A4 tetap masuk akal. Uji dengan contoh tabel lima kolom.

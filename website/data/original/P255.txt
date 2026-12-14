@@ -1,0 +1,1 @@
+Untuk proyek [PROYEK], tentukan titik checkpoint setelah pengumpulan bahan, implementasi modul, pengujian, dan build akhir. Pada setiap titik simpan versi, hash, file hasil, dan gate PASS. Jangan membiarkan progres hanya tersimpan dalam percakapan AI.

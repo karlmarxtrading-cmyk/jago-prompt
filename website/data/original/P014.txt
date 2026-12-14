@@ -1,0 +1,1 @@
+Dari daftar ide saya [DAFTAR], kelompokkan menjadi kebutuhan wajib, pengembangan berikutnya, dan eksperimen. Nilai dengan kriteria manfaat pengguna, kelayakan teknis, biaya, risiko, dan bukti yang mungkin didapat. Jangan menghapus ide; simpan yang ditunda sebagai backlog.

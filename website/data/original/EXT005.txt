@@ -1,0 +1,1 @@
+Ubah [STORYBOARD] menjadi daftar aset per adegan. Catat durasi, referensi yang sudah diizinkan, pembuat aset, dan bukti persetujuan. Tandai aset yang belum tersedia sebelum menyusun urutan produksi.

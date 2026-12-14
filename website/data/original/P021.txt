@@ -1,0 +1,1 @@
+Dari diskusi ini [HASIL DISKUSI], buat isi file brainstorming.md dengan tujuan, pengguna, ide fitur, benchmark, kendala, larangan, dan keputusan yang belum final. Jangan mengubah usulan menjadi keputusan. Beri teks Markdown lengkap siap saya simpan.

@@ -1,0 +1,1 @@
+Buat grid interaktif untuk memperlihatkan BFS, DFS, dan A* menemukan rute. Murid dapat menambah dinding, melihat urutan simpul, membandingkan panjang rute dan biaya, lalu mengulang dengan seed/kondisi sama. Jelaskan syarat optimalitas yang relevan.

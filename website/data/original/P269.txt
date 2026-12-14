@@ -1,0 +1,1 @@
+Tunjukkan kepada murid empat mesin kecil yang bisa mereka pahami tanpa API: IF–THEN, Fuzzy, Genetic Algorithm sederhana, dan Q-learning tabel. Untuk setiap mesin berikan input, proses, output, satu kesalahan umum, dan cara mencoba.

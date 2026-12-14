@@ -1,0 +1,1 @@
+Audit rencana deploy [REPO] di Laravel Cloud staging: PHP, komposer, environment, migrasi, database, queue/mail jika dipakai, serta rute health. Periksa biaya dan izin sebelum aksi. Tunjukkan tes smoke setelah deploy dan prosedur rollback tanpa menyalakan production.

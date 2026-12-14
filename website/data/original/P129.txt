@@ -1,0 +1,1 @@
+Saya menghadapi merge conflict pada [FILE]. Jelaskan kedua sisi perubahan berdasarkan commit dan PRD, identifikasi bagian yang harus dipertahankan, lalu usulkan resolusi minimal. Jangan menimpa perubahan pengguna lain hanya karena versi terbaru tampak lebih rapi.

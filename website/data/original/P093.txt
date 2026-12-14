@@ -1,0 +1,1 @@
+Untuk [SAAS], baca kontrak akses yang berlaku sebelum menyunting login staf. Jika pengguna tidak meminta MFA wajib, jangan diam-diam menambahkannya. Pertahankan kontrol keamanan yang memang diwajibkan dan uji authorization, session, CSRF, audit log, serta aksi sensitif secara tepat.

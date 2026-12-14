@@ -1,0 +1,1 @@
+Untuk latihan esai pecahan, rancang pemeriksa jawaban yang menerima bentuk ekuivalen seperti 1/2, 2/4, atau 0,5 jika konteksnya mengizinkan. Tolak input kosong/tidak sah dan berikan alasan koreksi. Jangan mencocokkan string mentah saja.

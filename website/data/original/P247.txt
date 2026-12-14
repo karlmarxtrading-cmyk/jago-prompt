@@ -1,0 +1,1 @@
+Untuk prompt [PROMPT], buat tiga skenario input: normal, ambigu, dan ekstrem. Simulasikan keluaran ideal dan jelaskan apakah prompt menghasilkan batas yang cukup jelas. Usulkan revisi minimal yang mencegah kesalahpahaman.

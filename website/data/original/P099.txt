@@ -1,0 +1,1 @@
+Audit [HTML/PDF] untuk font tertanam, lisensi, simbol matematika, aksara Indonesia, Unicode, dan tanda kutip khusus. Temukan kotak tofu, minus yang berubah, pecahan terpotong, dan rumus yang salah render. Laporkan uji font secara visual dan tekstual.

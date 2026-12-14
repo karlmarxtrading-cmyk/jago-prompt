@@ -1,0 +1,1 @@
+Sebelum mengubah [PROYEK], buat tabel tiga kolom: wajib diubah sesuai instruksi saya, wajib dipertahankan, dan usulan tambahan yang tidak boleh dieksekusi. Kerjakan hanya kolom pertama, lalu uji bahwa kolom kedua tidak rusak.

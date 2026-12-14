@@ -1,0 +1,1 @@
+Tingkatkan keterbacaan hasil HTML [FILE] dengan skala judul berjenjang, jarak baris, lebar kolom teks yang wajar, kontras, dan jarak antarcontoh. Pertahankan urutan dan isi dokumen. Sediakan mode cetak yang mempertahankan persamaan dan kode.

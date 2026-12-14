@@ -1,0 +1,1 @@
+Desain sistem latihan matematika yang memilih soal berikutnya dari hasil dan jenis kesalahan siswa. Jelaskan aturan adaptasi atau model yang dipakai, rentang level, dan cara guru mengoreksi kesalahan penempatan. Hindari level acak yang terasa tidak adil.

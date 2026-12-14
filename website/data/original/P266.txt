@@ -1,0 +1,1 @@
+Buat aktivitas 20 menit membandingkan prompt “Buat website bagus” dengan prompt berisi tujuan, bahan, scope, hasil, dan QA. Tunjukkan perbedaan keluaran pada tugas kecil yang sama tanpa mengklaim versi panjang otomatis sempurna.

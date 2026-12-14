@@ -1,0 +1,1 @@
+Rancang kelas yang mengubah ide satu kalimat menjadi storyboard, gambar, narasi, dan video pendek. Bedakan setiap artefak: gambar jadi bukan berarti MP4 jadi; naskah narasi bukan berarti audio sudah direkam. Ajarkan hak cipta dan pemeriksaan output.

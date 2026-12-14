@@ -1,0 +1,1 @@
+Dari prosedur teknis [TEKS], buat panduan untuk orang yang baru pertama kali memakai aplikasi. Berikan langkah bernomor, nama tombol yang terlihat, hasil tiap langkah, dan cara pulih bila gagal. Jangan mengasumsikan menu yang tidak terbukti ada.

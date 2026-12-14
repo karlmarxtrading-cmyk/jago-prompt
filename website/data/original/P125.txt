@@ -1,0 +1,1 @@
+Periksa repository [URL/ZIP] secara read-only: struktur root, framework, lockfile, folder build, branch, file konfigurasi, README, dan ukuran media. Jelaskan pengaturan hosting yang cocok berdasarkan fakta repo, bukan tebakan. Jangan mengubah source hanya untuk menyesuaikan jawaban.

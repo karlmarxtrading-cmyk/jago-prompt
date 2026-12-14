@@ -1,0 +1,1 @@
+Jika akun dan alat memang mengizinkan, gunakan integrasi [GITHUB/CLOUD BROWSER] untuk menerapkan perubahan pada proyek [NAMA]. Verifikasi identitas repo, branch, aplikasi hosting, dan lingkungan terlebih dahulu. Jangan menyentuh produksi atau mengeluarkan biaya tanpa izin. Jika akses tidak tersedia, laporkan keterbatasan dan hasil lokal yang benar-benar selesai.

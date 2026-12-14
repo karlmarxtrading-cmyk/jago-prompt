@@ -1,0 +1,1 @@
+Rancang perjalanan pengguna pertama kali untuk [APLIKASI], dari membuka halaman sampai berhasil menyelesaikan satu pekerjaan. Tunjukkan langkah yang membingungkan, cara mengurangi jumlah klik, pesan kesalahan yang ramah, dan bukti bahwa pengguna benar-benar mencapai tujuan.

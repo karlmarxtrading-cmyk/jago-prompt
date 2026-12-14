@@ -1,0 +1,1 @@
+Buat notebook/script Python untuk eksperimen [MODEL] dengan versi dependency, random seed, pemisahan data, pelatihan, evaluasi, dan laporan metrik. Simpan konfigurasi dan artefak, tanpa membocorkan data pribadi atau secret. Jangan menulis angka hasil sebelum kode dijalankan.

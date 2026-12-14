@@ -1,0 +1,1 @@
+Saya ingin memulai dengan prototipe [IDE] yang tidak memerlukan login, pembayaran, atau basis data. Rancang versi statis HTML/CSS/JavaScript dengan fitur nyata, penyimpanan lokal bila memang perlu, pesan kegagalan yang jelas, dan cara uji di HP.

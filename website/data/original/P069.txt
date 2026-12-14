@@ -1,0 +1,1 @@
+Untuk buku HTML dari [BUKU.md], buat daftar isi yang bisa dibuka/tutup, tautan bab dengan anchor stabil, posisi baca nyaman, dan tombol kembali ke daftar isi. Jangan menghilangkan heading, soal, atau pembahasan. Uji pada layar ponsel dan browser desktop.

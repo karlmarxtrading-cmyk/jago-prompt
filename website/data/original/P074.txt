@@ -1,0 +1,1 @@
+Periksa semua link internal, anchor daftar isi, tautan unduh, dan target eksternal pada [HTML]. Pastikan tidak ada 404 lokal, ID ganda, anchor salah, atau target membuka halaman tidak relevan. Berikan daftar temuan dan perbaikan minimal.

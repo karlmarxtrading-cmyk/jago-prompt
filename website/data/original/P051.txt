@@ -1,0 +1,1 @@
+Sesudah deploy ke [URL STAGING], cocokkan commit/versi dengan kandidat yang diuji. Buka halaman utama, navigasi, autentikasi bila ada, fitur inti, tema, bahasa, dan alur gagal; ambil bukti browser serta error log. Jangan menganggap deploy berhasil hanya karena pipeline hijau.

@@ -1,0 +1,3 @@
+PENTING: desain, UX, dan seluruh fitur pada [SOURCE UTAMA] SUDAH SAYA SUKAI. Tugas Anda BUKAN redesign dan BUKAN membangun ulang.
+Yang boleh diubah persis: [DAFTAR TERBATAS]. Yang WAJIB dipertahankan: semua elemen lain, aset, navigasi, akses, tema, bahasa, data, dan fitur yang sudah PASS. Yang DILARANG disentuh: [DAFTAR REPO/URL/FOLDER REFERENSI].
+Sebelum edit buat baseline hash dan screenshot; sesudah edit berikan diff per file, uji regresi, screenshot before/after, dan daftar setiap perubahan. Jika muncul ide tambahan, taruh di bagian USULAN—JANGAN DIEKSEKUSI. Batalkan perubahan di luar scope tanpa menghapus perbaikan yang sah.

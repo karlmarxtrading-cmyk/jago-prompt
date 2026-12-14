@@ -1,0 +1,1 @@
+Buat tabletop exercise untuk skenario [INSIDEN], meliputi deteksi, isolasi, komunikasi, pengumpulan bukti, pemulihan, dan pelajaran. Gunakan identitas dan data sintetis. Beri peran untuk Admin, Owner, dan pengguna serta keputusan yang harus diambil.

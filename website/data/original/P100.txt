@@ -1,0 +1,1 @@
+Baca [FILE.md], cari tabel dengan sel berlebih, pipa mentah, heading melompat, HTML mentah, pagar kode tak tertutup, dan persamaan bermasalah. Buat salinan sumber yang diperbaiki hanya pada cacat format, sertai diff agar materi tidak berubah.

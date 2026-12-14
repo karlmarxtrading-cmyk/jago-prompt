@@ -1,0 +1,1 @@
+Dari PRD [FILE], pisahkan P0 wajib, P1 penting, dan P2 opsi tanpa menurunkan syarat yang sudah dinyatakan wajib. Jelaskan ketergantungan antarfitur dan pengujian minimum sebelum rilis. Usulan pengurangan lingkup harus ditandai meminta persetujuan.

@@ -1,0 +1,1 @@
+Ubah outline [OUTLINE] menjadi bab belajar dengan pola contoh → mekanisme → praktik → soal dan jawaban langsung. Pertahankan level yang ditentukan dan gunakan Bahasa Indonesia alami. Untuk konsep teknis, tunjukkan apa yang dihitung mesin, bukan hanya daftar aplikasi.
